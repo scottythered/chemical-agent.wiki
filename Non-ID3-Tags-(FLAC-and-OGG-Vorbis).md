@@ -1,54 +1,54 @@
--acoustid_fingerprint
--acoustid_id
--album
--albumartistsort
--albumsort
--arranger
--artist
--artistsort
--asin
--author
--barcode
--bpm
--catalognumber
--compilation
--composer
--composersort
--conductor
--copyright
--date
--discnumber
--discsubtitle
--encodedby
--genre
--isrc
--language
--length
--lyricist
--media
--mood
--musicbrainz_albumartistid
--musicbrainz_albumid
--musicbrainz_albumstatus
--musicbrainz_albumtype
--musicbrainz_artistid
--musicbrainz_discid
--musicbrainz_releasegroupid
--musicbrainz_releasetrackid
--musicbrainz_trackid
--musicbrainz_trmid
--musicbrainz_workid
--musicip_fingerprint
--musicip_puid
--organization
--originaldate
--performer
--performer:*
--releasecountry
--replaygain_*_gain
--replaygain_*_peak
--title
--titlesort
--tracknumber
--version
--website
+- acoustid_fingerprint
+- acoustid_id
+- album
+- albumartistsort
+- albumsort
+- arranger
+- artist
+- artistsort
+- asin
+- author
+- barcode
+- bpm
+- catalognumber
+- compilation
+- composer
+- composersort
+- conductor
+- copyright
+- date
+- discnumber
+- discsubtitle
+- encodedby
+- genre
+- isrc
+- language
+- length
+- lyricist
+- media
+- mood
+- musicbrainz_albumartistid
+- musicbrainz_albumid
+- musicbrainz_albumstatus
+- musicbrainz_albumtype
+- musicbrainz_artistid
+- musicbrainz_discid
+- musicbrainz_releasegroupid
+- musicbrainz_releasetrackid
+- musicbrainz_trackid
+- musicbrainz_trmid
+- musicbrainz_workid
+- musicip_fingerprint
+- musicip_puid
+- organization
+- originaldate
+- performer
+- performer:*
+- releasecountry
+- replaygain_*_gain
+- replaygain_*_peak
+- title
+- titlesort
+- tracknumber
+- version
+- website
