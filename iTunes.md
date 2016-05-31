@@ -1,3 +1,5 @@
+File -> Library -> Export Library
+
 OS X: Fire up Script Editor (which is under Applications/AppleScript, but it will work with TextEdit). Paste the following code, then save as a Script called /Library/iTunes/Scripts/Refresh.scpt (create the Scripts directory if it doesn't already exist).
 
     tell application "iTunes"
