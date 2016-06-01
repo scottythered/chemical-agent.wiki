@@ -13,4 +13,4 @@ So far, I have simple scripts for embedding metadata in MP3s and FLAC files. The
 ## So What's Your Story?
 I am Scott Carlson, the Metadata Coordinator of Fondren Library at Rice University. I received my MLIS from Dominican University (River Forest, IL) and an Archives Certificate in Digital Stewardship from Simmons College (Boston, MA). I am also the co-founder of [Indie Preserves] (http://www.indiepreserves.info/), a website that provides practical preservation advice to independent music labels and bands. I've recently founded [Frodis Records] (http://www.frodisrecords.com/), an independent archival/reissue record label. Email me at sjc5@rice.edu.
 
-*Please don't write me telling me that I'm wrong -- I know that are varied app solutions for different file types, but I'm going somewhere with this.*
+/**Please don't write me telling me that I'm wrong -- I know that are varied app solutions for different file types, but I'm going somewhere with this.*
