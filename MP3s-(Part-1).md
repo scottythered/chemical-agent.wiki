@@ -49,4 +49,4 @@ Here's the meat of the script. Each of those column headers represent a variable
 
 Note that the MP3 is being read and saved as ID3 v2.3.0 -- the newest form of the ID3 specification is v2.4.0, but I've found some problems embedding text strings (especially copyright notices) and having them show up. Everything otherwise works perfectly for 2.3.0.
 
-Wanna see this script in action as part of an MP3 cleanup project? [Carry on...](x)
+Wanna see this script in action as part of an MP3 cleanup project? [Carry on...](https://github.com/scottythered/chemical-agent/wiki/MP3s-(Part-2:-Sample-Project))
