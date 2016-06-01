@@ -1,11 +1,11 @@
 The basic structure of the MP3 script looks like this:
 
     import csv
-    from mutagen.id3 import ID3, TRCK, TIT2, TALB, TPE1, TCOP, TYER, TCON # calls the necessary mutagen library ID3 tags
-    csvfile = open('test2.csv') # opens your CSV file, change to whatever yours is named
+    from mutagen.id3 import ID3, TRCK, TIT2, TALB, TPE1, TCOP, TYER, TCON
+    csvfile = open('test2.csv') 
     reader = csv.reader(csvfile)
-    next(reader) # skip header
-    for trackno, songFile, songTitle, album, artist, year, genre, rights in reader: # the columns in your csv
+    next(reader)
+    for trackno, songFile, songTitle, album, artist, year, genre, rights in reader:
         audio = ID3(songFile, v2_version=3)
         audio.add(TRCK(encoding=3, text=trackno))
         audio.add(TIT2(encoding=3, text=songTitle))
