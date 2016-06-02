@@ -34,7 +34,15 @@ One could write a simple program to parse the XML to rip out whatever fields we 
     itunes_csv -f number,name,artist,album,location -p [path to linbrary] > library.csv
 
 ## Clean Your Library Data
-With OpenRefine.
+This is where we go supernerd. [OpenRefine](https://github.com/OpenRefine/OpenRefine) is a wonderful open-source tool that will do a lot of data cleaning tasks in a GUI that are usually done with scripts. Change all of the song titles and artists from lower-case to sentence-case text? Done. Bulk change a certain artist to something else? Done.
+
+But what's really cool about OpenRefine is that it handles data cleaning that requires human intervention -- say, collapsing several misspelled or mistyped artist names to a single instance or spelling.
+
+If you want to get a handle on OpenRefine, please feel free to refer to another project of mine, [Grateful Data](https://github.com/scottythered/gratefuldata/wiki/About-Refine); that project's wiki provides a fairly quick-but-comprehensive overview of how to set up OpenRefine and what it can do for you. For now, I'm going to assume you've read some of that piece to get you started with the app.
+
+Fire up Refine and load your converted CSV library data.
+
+![x](https://c3.staticflickr.com/8/7606/26809125474_079281088d_z.jpg)
 
 ## Embed Your Clean Data
 
