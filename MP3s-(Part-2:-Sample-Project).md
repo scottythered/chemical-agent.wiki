@@ -3,11 +3,37 @@ So what's this Chemical Agent thing good for? Well, there are two paths. The fir
 The other is to revamp an existing block of data -- say, like an iTunes library. So let's do that.
 
 ## Export Your Library Metadata
+This is the easy part. All you have to do is select *File > Library > Export Library*. The result is a highly structured XML file. Here is an example from my own library:
 
-File -> Library -> Export Library
+	<key>3989</key>
+	<dict>
+		<key>Track ID</key><integer>3989</integer>
+		<key>Name</key><string>I'd Love Just Once to See You</string>
+		<key>Artist</key><string>Beach Boys</string>
+		<key>Kind</key><string>AAC audio file</string>
+		<key>Size</key><integer>1631921</integer>
+		<key>Total Time</key><integer>106299</integer>
+		<key>Date Modified</key><date>2015-10-26T11:33:29Z</date>
+		<key>Date Added</key><date>2012-05-29T00:14:19Z</date>
+		<key>Bit Rate</key><integer>121</integer>
+		<key>Sample Rate</key><integer>44100</integer>
+		<key>Play Count</key><integer>10</integer>
+		<key>Play Date</key><integer>3538125282</integer>
+		<key>Play Date UTC</key><date>2016-02-12T18:34:42Z</date>
+		<key>Skip Count</key><integer>3</integer>
+		<key>Skip Date</key><date>2015-12-30T23:22:30Z</date>
+		<key>Persistent ID</key><string>BE5B34D3AF6A946A</string>
+		<key>Track Type</key><string>File</string>
+		<key>Location</key><string>file://localhost/[...]</string>
+		<key>File Folder Count</key><integer>4</integer>
+		<key>Library Folder Count</key><integer>2</integer>
+	</dict>
+
+One could write a simple program to parse the XML to rip out whatever fields we want, but luckily, (many) someones have already done that for us. My favorite is a command line program called [itunes_csv](https://github.com/andyw8/itunes_csv) that is simple and lightweight. After installing, point it at your Library XML and tell it what you want to output. Here's what I've done:
+
+    itunes_csv -f number,name,artist,album,location -p [path to linbrary] > library.csv
 
 ## Clean Your Library Data
-
 With OpenRefine.
 
 ## Embed Your Clean Data
