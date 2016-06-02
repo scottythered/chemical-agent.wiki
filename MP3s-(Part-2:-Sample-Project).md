@@ -48,19 +48,19 @@ Fire up Refine and load your converted CSV library data.
 
 I don't know about you, but my library's artist names are especially susceptible to misidentification. Let's pull a text facet on that column, and start a cluster.
 
-![x](https://c8.staticflickr.com/8/7469/27346169511_86a000d23f_q.jpg)
+![x](https://c2.staticflickr.com/8/7469/27346169511_95ff2c32aa_o.png)
 
-![x](https://c7.staticflickr.com/8/7641/27319380662_a9804dd296_q.jpg)
+![x](https://c2.staticflickr.com/8/7641/27319380662_168d9b562a_o.png)
 
 Right away, there are a couple problem names. There will be even more when I dig deeper into my cleaning.
 
-![x](https://c7.staticflickr.com/8/7185/27383608886_32a52bdf12_q.jpg)
+![x](https://c2.staticflickr.com/8/7185/27383608886_243e491950_o.png)
 
 When all is said and doen with cleaning, I've only touched the artist names in my CSV data. So, we'll go ahead and get rid of everything but the pathway to the file and the artist info, and export as a new CSV.
 
-![x](https://c1.staticflickr.com/8/7302/26809125384_06378db075_q.jpg)
+![x](https://c2.staticflickr.com/8/7302/26809125384_b1d220e7d1_o.png)
 
-![x](https://c5.staticflickr.com/8/7338/26809125404_dff7ff6142_q.jpg)
+![x](https://c2.staticflickr.com/8/7338/26809125404_fc9acc35ca_o.png)
 
 ## Embed Your Clean Data
 Now we can go back to our standard Mutagen script and modify it to do what we want. This can be done by A) editing the CSV file to match the pre-written script or B) modifying the script so that we don't have to change the CSV file. In either case...
