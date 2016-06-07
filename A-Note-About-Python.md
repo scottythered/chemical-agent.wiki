@@ -3,6 +3,7 @@ Obviously, the first thing you will need to run these scripts is Python, a power
 Mutagen is a Python-oriented *library*, or a bunch of code that provides some generic functionality that can be used for specific applications. Because Python itself wasn't written with the specific intention of updating audio metadata, some wonderful programmers (Joe Wreschnig, Michael Urman, Lukáš Lalinský, Christoph Reiter, Ben Ockmore & others) made a library that would facilitate Python doing just that.
 
 Note that the Python scripts here in the Git have the suffixes **.py**. Once Python is downloaded, files with these suffixes should be recognized as executable Python documents. If you have no experience with Python, you could conceivably
+
 1. Pull down the scripts and the sample meta CSV file to your computer,
 2. Update the CSV with your metadata and the paths to your files, and
 3. Double click the Python script to have your audio files tagged like magic.
