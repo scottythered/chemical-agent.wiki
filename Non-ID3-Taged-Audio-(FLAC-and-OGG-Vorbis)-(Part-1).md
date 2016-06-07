@@ -73,3 +73,5 @@ Note that unlike the MP3 script, we're not declaring anything except for FLAC --
 - musicbrainz_workid
 - musicip_fingerprint
 - musicip_puid
+
+Just as before, we can use this simple script to [clean up a long list of FLAC files...](https://github.com/scottythered/chemical-agent/wiki/Non-ID3-Taged-Audio-(Part-2:-Sample-Project))
