@@ -20,7 +20,7 @@ The basic structure of [the non-MP3 version of the script](https://github.com/sc
         audio["genre"] = genre
         audio.save()
 
-Note that unlike the MP3 script, we're not declaring anything except for FLAC -- no ID3 tags are involved, and so we don't have to worry about getting those perfectly right. Rather, Mutagen has a list of general, simplified meta tagsfor these kinds of files. For helpfulness, I've included most of them below, 99 percent of which do not need much of an explanation.
+Note that unlike the MP3 script, we're not declaring anything except for FLAC -- no ID3 tags are involved, and so we don't have to worry about getting those perfectly right. Rather, Mutagen has a list of general, simplified meta tags for these kinds of files. For helpfulness, I've included most of them below, 99 percent of which do not need much of an explanation.
 
 - acoustid_fingerprint
 - acoustid_id
