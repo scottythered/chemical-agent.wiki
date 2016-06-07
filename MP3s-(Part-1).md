@@ -1,6 +1,6 @@
 Okay, so you want to make some changes to a collection of MP3s. The first thing you need to familiarize yourself with is the highly structured [ID3 tag format](http://id3.org/id3v2.3.0). What we think of tag or metadata fields are represented by a series of 4-character codes. (For example, the chunk of meta known as an album title is signified with the code *TALB*.)
 
-The basic structure of the MP3 script looks like this:
+The basic structure of the [MP3 script](https://github.com/scottythered/chemical-agent/blob/master/MP3-csv.py) looks like this:
 
     import csv
     from mutagen.id3 import ID3, TRCK, TIT2, TALB, TPE1, TCOP, TYER, TCON
