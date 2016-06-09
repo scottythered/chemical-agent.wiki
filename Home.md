@@ -1,5 +1,5 @@
 ## About Chemical Agent
-Chemical Agent is a set of (VERY simple) Mutagen-based Python scripts to facilitate bulk audio metadata/tag changes from CSV and TSV files without a GUI program. By default, the scripts in Chemical Agent will automatically insert track, artist, title, album-title, year, genre and copyright metadata/tags from a data file.
+Chemical Agent is a set of (VERY simple) Mutagen-based Python scripts to facilitate bulk audio metadata/tag changes from CSV files without a GUI program. By default, the scripts in Chemical Agent will automatically insert track, artist, title, album-title, year, genre and copyright metadata/tags from a data file.
 
 ## Why Chemical Agent?
 These Python scripts were developed for a project at work. My initial intent was to embed audio metadata from data files using GUI programs for people that I work with, who are experts in their fields but are not programmers. As it turns out, GUI embedding is super easy for WAVs (more on that in a second) but not so much for non-WAV audio*. The best that I found was a GUI program that had died almost a decade ago -- in fact, a lot of tools had died years prior to my project. I decided some kind of script/library combo was necessary.
